@@ -179,16 +179,20 @@ preset_keys:
   Keyboard_email: { label: 邮箱, functional: true, send: Eisu_toggle, select: email }
   Mail_Gmail_Raw: { label: "@gmail.com", commit: "@gmail.com" }
   Mail_Outlook_Raw: { label: "@outlook.com", commit: "@outlook.com" }
+  Mail_Proton_Raw: { label: "@proton.me", commit: "@proton.me" }
   Mail_Hotmail_Raw: { label: "@hotmail.com", commit: "@hotmail.com" }
   Mail_QQ_Raw: { label: "@qq.com", commit: "@qq.com" }
   Mail_163_Raw: { label: "@163.com", commit: "@163.com" }
-  Mail_Proton_Raw: { label: "@proton.me", commit: "@proton.me" }
+  Mail_126_Raw: { label: "@126.com", commit: "@126.com" }
+  Mail_Foxmail_Raw: { label: "@foxmail.com", commit: "@foxmail.com" }
   Mail_Gmail: { label: "@gmail.com", text: "{Mail_Gmail_Raw}{Keyboard_back}" }
   Mail_Outlook: { label: "@outlook.com", text: "{Mail_Outlook_Raw}{Keyboard_back}" }
+  Mail_Proton: { label: "@proton.me", text: "{Mail_Proton_Raw}{Keyboard_back}" }
   Mail_Hotmail: { label: "@hotmail.com", text: "{Mail_Hotmail_Raw}{Keyboard_back}" }
   Mail_QQ: { label: "@qq.com", text: "{Mail_QQ_Raw}{Keyboard_back}" }
   Mail_163: { label: "@163.com", text: "{Mail_163_Raw}{Keyboard_back}" }
-  Mail_Proton: { label: "@proton.me", text: "{Mail_Proton_Raw}{Keyboard_back}" }
+  Mail_126: { label: "@126.com", text: "{Mail_126_Raw}{Keyboard_back}" }
+  Mail_Foxmail: { label: "@foxmail.com", text: "{Mail_Foxmail_Raw}{Keyboard_back}" }
 
 preset_keyboards:
   default:
@@ -629,17 +633,8 @@ preset_keyboards:
       - { click: Mail_163, width: 33, height: 72 }
       - { click: Mail_Hotmail, width: 33, height: 72 }
       - { click: Keyboard_back, width: 34, height: 72, key_text_size: 16, key_back_color: off_key_back_color, hilited_key_back_color: hilited_off_key_back_color }
-      - { click: BackSpace, swipe_left: Escape, width: 33, height: 72, key_back_color: off_key_back_color, hilited_key_back_color: hilited_off_key_back_color }
-      - {
-          click: Return,
-          width: 33,
-          height: 72,
-          key_text_size: 16,
-          key_back_color: enter_back_color,
-          hilited_key_back_color: hilited_enter_back_color,
-          key_text_color: enter_text_color,
-          hilited_key_text_color: enter_text_color,
-        }
+      - { click: Mail_126, width: 33, height: 72 }
+      - { click: Mail_Foxmail, width: 33, height: 72 }
 
 android_keys:
   __include: trime:/android_keys
