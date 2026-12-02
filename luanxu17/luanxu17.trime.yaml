@@ -427,7 +427,7 @@ preset_keyboards:
       - { click: "8", width: 20, height: 55, key_text_size: 23}
       - { click: "9", width: 20, height: 55, key_text_size: 23}
       - { width: 3, height: 55 }
-      - { click: "/", label_symbol: ":", swipe_up: ":", width: 17, height: 55 }
+      - { click: ":", label_symbol: "/", swipe_up: "/", width: 17, height: 55 }
 
       # 第 4 行：返回 | 间距 | , 0 . | 间距 | 回车
       - { click: ",", label: ",", label_symbol: ";", swipe_up: ";", width: 17, height: 50 }
