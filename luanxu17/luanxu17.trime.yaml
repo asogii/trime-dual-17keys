@@ -234,7 +234,7 @@ preset_keyboards:
       - { click: t, label: "T", hint: "er ong", label_symbol: "；", swipe_up: "；", width: 17, height: 55, key_text_size: 20 }
       - {
           click: BackSpace,
-          label_symbol: "清空",
+          label_symbol: " ",
           swipe_up: Clear,
           swipe_left: Escape,
           width: 16,
@@ -347,11 +347,9 @@ preset_keyboards:
       - { click: "m", label_symbol: "/", swipe_up: "/", width: 10, height: 43, key_text_size: 24, key_text_offset_y: 5.5 }
       - {
           click: BackSpace,
-          label_symbol: "清空",
+          label_symbol: " ",
           swipe_up: Clear,
           swipe_left: Escape,
-          symbol_text_size: 10,
-          key_text_offset_y: 5.5,
           width: 15,
           height: 43,
           key_back_color: off_key_back_color,
@@ -422,7 +420,7 @@ preset_keyboards:
       - { click: "2", width: 20, height: 55, key_text_size: 23}
       - { click: "3", width: 20, height: 55, key_text_size: 23}
       - { width: 3, height: 55 }
-      - { click: BackSpace, label_symbol: "清空", swipe_up: Clear, swipe_left: Escape, width: 17, height: 55, key_text_size: 20, key_back_color: off_key_back_color, hilited_key_back_color: hilited_off_key_back_color }
+      - { click: BackSpace, label_symbol: " ", swipe_up: Clear, swipe_left: Escape, width: 17, height: 55, key_text_size: 20, key_back_color: off_key_back_color, hilited_key_back_color: hilited_off_key_back_color }
 
       # 第 2 行：- | 间距 | 4 5 6 | 间距 | / (上滑 %)
       - { click: "-", width: 17, height: 55 }
@@ -509,7 +507,7 @@ preset_keyboards:
       - { click: '↓', label_symbol: '↘', swipe_up: '↘', key_text_offset_y: 5.5 }
       - { click: '≈', label_symbol: '≡', swipe_up: '≡', key_text_offset_y: 5.5 }
       - { click: '√', label_symbol: '∞', swipe_up: '∞', key_text_offset_y: 5.5 }
-      - { click: BackSpace, label_symbol: "清空", swipe_up: Clear, swipe_left: Escape, key_text_offset_y: 5.5, width: 20, key_back_color: off_key_back_color, hilited_key_back_color: hilited_off_key_back_color }
+      - { click: BackSpace, label_symbol: " ", swipe_up: Clear, swipe_left: Escape, width: 20, key_back_color: off_key_back_color, hilited_key_back_color: hilited_off_key_back_color }
 
       # 第 5 行：底栏
       - { click: Keyboard_back, width: 20, key_text_size: 16, key_back_color: off_key_back_color, hilited_key_back_color: hilited_off_key_back_color }
@@ -577,7 +575,7 @@ preset_keyboards:
       - { click: '↓', label_symbol: '↘', swipe_up: '↘', key_text_offset_y: 5.5 }
       - { click: '≈', label_symbol: '≡', swipe_up: '≡', key_text_offset_y: 5.5 }
       - { click: '√', label_symbol: '∞', swipe_up: '∞', key_text_offset_y: 5.5 }
-      - { click: BackSpace, label_symbol: "清空", swipe_up: Clear, swipe_left: Escape, key_text_offset_y: 5.5, width: 20, key_back_color: off_key_back_color, hilited_key_back_color: hilited_off_key_back_color }
+      - { click: BackSpace, label_symbol: " ", swipe_up: Clear, swipe_left: Escape, width: 20, key_back_color: off_key_back_color, hilited_key_back_color: hilited_off_key_back_color }
 
       # 第 5 行：底栏
       - { click: Keyboard_back, width: 20, key_text_size: 16, key_back_color: off_key_back_color, hilited_key_back_color: hilited_off_key_back_color }
@@ -600,10 +598,10 @@ preset_keyboards:
     keys:
       # 第 1 行：返回(回到上一主键盘) | 行首(上滑撤销) | ▲ | 行尾(上滑重做) | 退格(上滑清空/左滑清码)
       - { click: Keyboard_back, width: 20, height: 72, key_back_color: off_key_back_color, hilited_key_back_color: hilited_off_key_back_color }
-      - { click: Home, label_symbol: "撤销", swipe_up: undo, width: 20, height: 72 }
+      - { click: Home, label_symbol: "↶", swipe_up: undo, symbol_text_size: 15, key_symbol_offset_y: 5, width: 20, height: 72 }
       - { click: Up, width: 20, height: 72, key_back_color: arrow_key_back_color, hilited_key_back_color: hilited_arrow_key_back_color }
-      - { click: End, label_symbol: "重做", swipe_up: redo, width: 20, height: 72 }
-      - { click: BackSpace, label_symbol: "清空", swipe_up: Clear, swipe_left: Escape, width: 20, height: 72, key_back_color: off_key_back_color, hilited_key_back_color: hilited_off_key_back_color }
+      - { click: End, label_symbol: "↷", swipe_up: redo, symbol_text_size: 15, key_symbol_offset_y: 5, width: 20, height: 72 }
+      - { click: BackSpace, label_symbol: " ", swipe_up: Clear, swipe_left: Escape, width: 20, height: 72, key_back_color: off_key_back_color, hilited_key_back_color: hilited_off_key_back_color }
 
       # 第 2 行：全选 | ◀ | 选择(锁定Shift配合方向键选词) | ▶ | 粘贴
       - { click: select_all, width: 20, height: 72, key_back_color: off_key_back_color, hilited_key_back_color: hilited_off_key_back_color }
