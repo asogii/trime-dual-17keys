@@ -155,7 +155,8 @@ preset_keys:
   paste: { label: 粘贴, functional: true, send: Control+v }
   undo: { label: 撤销, functional: true, send: Control+z }
   redo: { label: 重做, functional: true, send: Control+y }
-  Clear: { label: 清空, functional: true, text: "{select_all}{BackSpace}" }
+  Select_Home: { label: 选至行首, functional: true, send: Shift+Home }
+  Clear: { label: 清空行, functional: true, text: "{End}{Select_Home}{BackSpace}" }
   Keyboard_back: { label: 返回, functional: true, send: Eisu_toggle, select: .last_lock }
   Keyboard_default: { label: 中, functional: true, send: Eisu_toggle, select: default }
   Keyboard_letter: { label: 英, functional: true, send: Eisu_toggle, select: letter }
@@ -596,11 +597,11 @@ preset_keyboards:
     key_text_size: 17
     lock: false
     keys:
-      # 第 1 行：返回(回到上一主键盘) | 行首(上滑撤销) | ▲ | 行尾(上滑重做) | 退格(上滑清空/左滑清码)
+      # 第 1 行：返回(回到上一主键盘) | 行首(上滑撤销) | ▲ | 行尾(上滑重做) | 退格(上滑清空当前行/左滑清码)
       - { click: Keyboard_back, width: 20, height: 72, key_back_color: off_key_back_color, hilited_key_back_color: hilited_off_key_back_color }
-      - { click: Home, label_symbol: "↶", swipe_up: undo, symbol_text_size: 15, key_symbol_offset_y: 5, width: 20, height: 72 }
+      - { click: Home, label_symbol: "↺", swipe_up: undo, symbol_text_size: 15, key_symbol_offset_y: 3, width: 20, height: 72 }
       - { click: Up, width: 20, height: 72, key_back_color: arrow_key_back_color, hilited_key_back_color: hilited_arrow_key_back_color }
-      - { click: End, label_symbol: "↷", swipe_up: redo, symbol_text_size: 15, key_symbol_offset_y: 5, width: 20, height: 72 }
+      - { click: End, label_symbol: "↻", swipe_up: redo, symbol_text_size: 15, key_symbol_offset_y: 3, width: 20, height: 72 }
       - { click: BackSpace, label_symbol: " ", swipe_up: Clear, swipe_left: Escape, width: 20, height: 72, key_back_color: off_key_back_color, hilited_key_back_color: hilited_off_key_back_color }
 
       # 第 2 行：全选 | ◀ | 选择(锁定Shift配合方向键选词) | ▶ | 粘贴
